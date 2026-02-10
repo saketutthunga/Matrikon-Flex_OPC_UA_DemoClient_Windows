@@ -1,0 +1,26 @@
+var classuasdk_1_1_server_on_network__t =
+[
+    [ "ServerOnNetwork_t", "classuasdk_1_1_server_on_network__t.html#a84454c087337d0b4019a9d544467c3ed", null ],
+    [ "~ServerOnNetwork_t", "classuasdk_1_1_server_on_network__t.html#aaec3aa54f64ffd7e8cbf5eb4a03f59d5", null ],
+    [ "UA_DECLARE_RUNTIME_TYPE", "classuasdk_1_1_server_on_network__t.html#ac47c33b673f5a986e332f7b98a97c936", null ],
+    [ "operator==", "classuasdk_1_1_server_on_network__t.html#a78305098aa28cef347842add88d455a7", null ],
+    [ "operator==", "classuasdk_1_1_server_on_network__t.html#a98e1b877b8da884cb1f0e0e6be3a228f", null ],
+    [ "operator>", "classuasdk_1_1_server_on_network__t.html#ace2a5ff7cadb6b013dd2449d141e9232", null ],
+    [ "operator>", "classuasdk_1_1_server_on_network__t.html#ab4c4754ff7a0a703c4597f692c29ace6", null ],
+    [ "CopyTo", "classuasdk_1_1_server_on_network__t.html#ae790d445c453a2fd0d777b71caf7f212", null ],
+    [ "CopyFrom", "classuasdk_1_1_server_on_network__t.html#a6c3ebe69db7e5c68b61f22ac48259802", null ],
+    [ "CopyFrom", "classuasdk_1_1_server_on_network__t.html#a751f9f187101b5a436279c23f113d7fc", null ],
+    [ "TypeId", "classuasdk_1_1_server_on_network__t.html#ac6c2d714176950badf21e9c4cb922e7a", null ],
+    [ "BinaryEncodingId", "classuasdk_1_1_server_on_network__t.html#aa297d2d1c0beb4afb5e5463dc163287b", null ],
+    [ "RecordId", "classuasdk_1_1_server_on_network__t.html#a7fb4edfe7ba7b47e6772b444d4356e2f", null ],
+    [ "RecordId", "classuasdk_1_1_server_on_network__t.html#a32ff4d27770ec391d4cee96207b44ef1", null ],
+    [ "ServerName", "classuasdk_1_1_server_on_network__t.html#a9ee6d8e901a183e1156056072fd09306", null ],
+    [ "ServerName", "classuasdk_1_1_server_on_network__t.html#ae63489120b3ebdd31961e3037f637c18", null ],
+    [ "DiscoveryUrl", "classuasdk_1_1_server_on_network__t.html#a7c415b00c85aff53d6e8df89269a4c61", null ],
+    [ "DiscoveryUrl", "classuasdk_1_1_server_on_network__t.html#a509a603357f428d3c0998ace52e3d176", null ],
+    [ "ServerCapabilities", "classuasdk_1_1_server_on_network__t.html#aa9047791946432addc44840dfaf4ed0a", null ],
+    [ "ServerCapabilities", "classuasdk_1_1_server_on_network__t.html#ab6854680fb58fe3eb783b5826967f135", null ],
+    [ "Encode", "classuasdk_1_1_server_on_network__t.html#a7ce399cf34091fe89f11d023fb00a2df", null ],
+    [ "Decode", "classuasdk_1_1_server_on_network__t.html#a78949a53994f47ef4c8faedde4a01ed4", null ],
+    [ "TYPE_ID", "classuasdk_1_1_server_on_network__t.html#a9c688b1fd10f9c0dccf6034684369e8a", null ]
+];

@@ -1,0 +1,26 @@
+var classuasdk_1_1_tcp_connection_platform__t =
+[
+    [ "~TcpConnectionPlatform_t", "classuasdk_1_1_tcp_connection_platform__t.html#afbed0c0d2ab85b54473bc481c08656f6", null ],
+    [ "~TcpConnectionPlatform_t", "classuasdk_1_1_tcp_connection_platform__t.html#afbed0c0d2ab85b54473bc481c08656f6", null ],
+    [ "Socket", "classuasdk_1_1_tcp_connection_platform__t.html#acb3dd620804d78a4a4ef7881dd6ea7a5", null ],
+    [ "Initialise", "classuasdk_1_1_tcp_connection_platform__t.html#a31b0de7ad899fa5ea805ee387db7a186", null ],
+    [ "IPEndpoint", "classuasdk_1_1_tcp_connection_platform__t.html#a79c87f33bf80534e8ba98fbcfc81f62f", null ],
+    [ "CoreOpened", "classuasdk_1_1_tcp_connection_platform__t.html#aa9df027ed4f40e4761d0562262f9bfbf", null ],
+    [ "Close", "classuasdk_1_1_tcp_connection_platform__t.html#af13bae4c7287be96f196d5c514c4d66d", null ],
+    [ "Send", "classuasdk_1_1_tcp_connection_platform__t.html#a383a7f274f68bd7cda3847ded05aea45", null ],
+    [ "Receive", "classuasdk_1_1_tcp_connection_platform__t.html#a747078cebd1e97c4969b9c7e9ac16f6b", null ],
+    [ "NotifyCoreWhenDataAvailable", "classuasdk_1_1_tcp_connection_platform__t.html#ab14a522bfd53a3c2c00aae721e69129a", null ],
+    [ "Error", "classuasdk_1_1_tcp_connection_platform__t.html#a508be6b4273792dc4579c7cc1d8bd7c8", null ],
+    [ "DataAvailable", "classuasdk_1_1_tcp_connection_platform__t.html#ab3ddb74f969f69241f701d54812a2e54", null ],
+    [ "NetworkReady", "classuasdk_1_1_tcp_connection_platform__t.html#a877bd2af5b993ef00013f58f582b4ce6", null ],
+    [ "Delete", "classuasdk_1_1_tcp_connection_platform__t.html#aa5eb85a6ac5bbe0b77e346074576db1a", null ],
+    [ "Socket", "classuasdk_1_1_tcp_connection_platform__t.html#acb3dd620804d78a4a4ef7881dd6ea7a5", null ],
+    [ "Initialise", "classuasdk_1_1_tcp_connection_platform__t.html#a15a6d5a23942393ba569a7bba172c351", null ],
+    [ "IPEndpoint", "classuasdk_1_1_tcp_connection_platform__t.html#a79c87f33bf80534e8ba98fbcfc81f62f", null ],
+    [ "CoreOpened", "classuasdk_1_1_tcp_connection_platform__t.html#aa9df027ed4f40e4761d0562262f9bfbf", null ],
+    [ "Close", "classuasdk_1_1_tcp_connection_platform__t.html#af13bae4c7287be96f196d5c514c4d66d", null ],
+    [ "Send", "classuasdk_1_1_tcp_connection_platform__t.html#a383a7f274f68bd7cda3847ded05aea45", null ],
+    [ "Receive", "classuasdk_1_1_tcp_connection_platform__t.html#a747078cebd1e97c4969b9c7e9ac16f6b", null ],
+    [ "NotifyCoreWhenDataAvailable", "classuasdk_1_1_tcp_connection_platform__t.html#ab14a522bfd53a3c2c00aae721e69129a", null ],
+    [ "CoreConnection", "classuasdk_1_1_tcp_connection_platform__t.html#a0ab884444b1036d0224ef0b00124b7ff", null ]
+];

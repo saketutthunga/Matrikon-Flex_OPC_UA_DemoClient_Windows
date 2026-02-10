@@ -1,0 +1,26 @@
+var classuasdk_1_1_i_server_core__t =
+[
+    [ "~IServerCore_t", "classuasdk_1_1_i_server_core__t.html#ab256bac7318c1f392687a30f26eb56de", null ],
+    [ "Create", "classuasdk_1_1_i_server_core__t.html#ad4743236d30bc21f2601b842479093e7", null ],
+    [ "CreateConfiguration", "classuasdk_1_1_i_server_core__t.html#aa4d26a1c936a5a9dac4a992f13a499da", null ],
+    [ "CreateXmlNodesetIO", "classuasdk_1_1_i_server_core__t.html#aa83e73eb17966f861ed86d0072c0d1dc", null ],
+    [ "CreateAddressSpace", "classuasdk_1_1_i_server_core__t.html#ada30e0e6b97962764f642294f4b6b76f", null ],
+    [ "CreateAddressSpace", "classuasdk_1_1_i_server_core__t.html#af0697311dc296cbf521acfd7817c0fdf", null ],
+    [ "CreateAllocator", "classuasdk_1_1_i_server_core__t.html#afbfacf84c12ca7e31bbb664192471045", null ],
+    [ "Initialise", "classuasdk_1_1_i_server_core__t.html#a3604f1b120e9bb169074be2b8a1c2c7c", null ],
+    [ "Start", "classuasdk_1_1_i_server_core__t.html#aaa2614961600ea2a707a6c7139372b50", null ],
+    [ "Stop", "classuasdk_1_1_i_server_core__t.html#adaef2b368ff56a11c7da02c6c482cb58", null ],
+    [ "Shutdown", "classuasdk_1_1_i_server_core__t.html#affc8522cae661a607259b60db2fb5f74", null ],
+    [ "GetConfiguration", "classuasdk_1_1_i_server_core__t.html#a1e4332d2f521f95885b5cb9d302f9ac3", null ],
+    [ "Malloc", "classuasdk_1_1_i_server_core__t.html#a51a2f1b54161fb67be1b98bf50f723c9", null ],
+    [ "Calloc", "classuasdk_1_1_i_server_core__t.html#a3b8c13b39359cb53f32b15e7cb9f1642", null ],
+    [ "Realloc", "classuasdk_1_1_i_server_core__t.html#aa73fb63788fa96b923e8e3c4017dc53c", null ],
+    [ "Free", "classuasdk_1_1_i_server_core__t.html#aa0c94243d625fc0529d6baa3d60633ca", null ],
+    [ "SecurityValidateApplicationInstanceCertificate", "classuasdk_1_1_i_server_core__t.html#a158c465e340eb5a44083d901e0f24da4", null ],
+    [ "SecurityCreateSelfSignedApplicationInstanceCertificate", "classuasdk_1_1_i_server_core__t.html#a4c162c05be753d9f140720584e647a5d", null ],
+    [ "SecurityRefreshCertificateDirectoryStores", "classuasdk_1_1_i_server_core__t.html#a7d2f2e41bd924f8422b7a72bb2dc8fdf", null ],
+    [ "SecurityCreateCertificateDirectoryStores", "classuasdk_1_1_i_server_core__t.html#a8a089a19cc1d2af9c261f49470471038", null ],
+    [ "TCPNewConnectionReceived", "classuasdk_1_1_i_server_core__t.html#aa90eda4d5bd14af16fd1ce242a5130c9", null ],
+    [ "FireEvent", "classuasdk_1_1_i_server_core__t.html#a9e2437f3878b6909867d2eb712d678fc", null ],
+    [ "RegisterAuditEventListener", "classuasdk_1_1_i_server_core__t.html#a0b680e8c6cb6cb108ee0dd75010e5856", null ]
+];

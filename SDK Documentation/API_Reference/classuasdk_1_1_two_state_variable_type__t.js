@@ -1,0 +1,25 @@
+var classuasdk_1_1_two_state_variable_type__t =
+[
+    [ "TwoStateVariableType_t", "classuasdk_1_1_two_state_variable_type__t.html#a6b9a5617050751197324d77693af20af", null ],
+    [ "~TwoStateVariableType_t", "classuasdk_1_1_two_state_variable_type__t.html#ac066744ad588a6e46299cf905a03aaee", null ],
+    [ "Initialise", "classuasdk_1_1_two_state_variable_type__t.html#af08916d9a712d2c401cefb3102b5fec1", null ],
+    [ "Id", "classuasdk_1_1_two_state_variable_type__t.html#a6286e95591a37eb2635dd5e0335e8dd0", null ],
+    [ "Id", "classuasdk_1_1_two_state_variable_type__t.html#a5c1be2cbca935e06ef0b95b67bb3ef5e", null ],
+    [ "TransitionTime", "classuasdk_1_1_two_state_variable_type__t.html#a3fda08f7c06085dad296565073a4b37d", null ],
+    [ "TransitionTime", "classuasdk_1_1_two_state_variable_type__t.html#a457d0fbec46bbdada734ff715a3ce5bd", null ],
+    [ "EffectiveTransitionTime", "classuasdk_1_1_two_state_variable_type__t.html#a7938c5a0d29b4bdd325a88926df5fd68", null ],
+    [ "EffectiveTransitionTime", "classuasdk_1_1_two_state_variable_type__t.html#a84181e50d5f9827a5765f90ffa0fd82e", null ],
+    [ "TrueState", "classuasdk_1_1_two_state_variable_type__t.html#a1bb6fda34dbeb67ddfaf20934a28782d", null ],
+    [ "TrueState", "classuasdk_1_1_two_state_variable_type__t.html#ae7d68c52a258e18016fb3225343f52f8", null ],
+    [ "FalseState", "classuasdk_1_1_two_state_variable_type__t.html#a58a4dbc5fd8f497bdb520775ef018f98", null ],
+    [ "FalseState", "classuasdk_1_1_two_state_variable_type__t.html#ad1766ed50387ac264deecb58e9cf17c0", null ],
+    [ "Name", "classuasdk_1_1_two_state_variable_type__t.html#a89ae79328f7d3d3f614db9e884407b1e", null ],
+    [ "Name", "classuasdk_1_1_two_state_variable_type__t.html#a4d224c281491af9ac16f8d9e452b9769", null ],
+    [ "Number", "classuasdk_1_1_two_state_variable_type__t.html#a15128e174508b82fb5b6e3d158b59e52", null ],
+    [ "Number", "classuasdk_1_1_two_state_variable_type__t.html#a8593a26a9b056ed441b754b8f0cca8e0", null ],
+    [ "EffectiveDisplayName", "classuasdk_1_1_two_state_variable_type__t.html#a96594b7cf6d84ce9829dd0d7e370e3d6", null ],
+    [ "EffectiveDisplayName", "classuasdk_1_1_two_state_variable_type__t.html#a9bebdde933efa8b15dfb20b37229e59f", null ],
+    [ "Value", "classuasdk_1_1_two_state_variable_type__t.html#ab59513f5cb0a2b5bb565a2001a645ce1", null ],
+    [ "CopyFrom", "classuasdk_1_1_two_state_variable_type__t.html#ab82686e6f0795d367e2c0ef2f7fc1b9e", null ],
+    [ "CopyTo", "classuasdk_1_1_two_state_variable_type__t.html#ac3a3e4a3ecf462304621ca0942ec2665", null ]
+];

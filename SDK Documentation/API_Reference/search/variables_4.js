@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['data',['data',['../struct_u_a___u_t_f8__string__t.html#a579f5164b5b16e18ddcdb0296ef81799',1,'UA_UTF8_string_t::data()'],['../struct_u_a___byte__string__t.html#abe222f6d3581e7920dcad5306cc906a8',1,'UA_Byte_string_t::data()'],['../structuasdk_1_1_file_read_context__t.html#af735f84a028b7eb474ce73360d3694d1',1,'uasdk::FileReadContext_t::data()']]],
+  ['data_5fitem_5fconfig',['data_item_config',['../struct_u_a___analog_item__t.html#a3b208c4c7dd1b5a3ccd5b04f2c2c79b9',1,'UA_AnalogItem_t::data_item_config()'],['../struct_u_a___two_state_discrete__t.html#a3b208c4c7dd1b5a3ccd5b04f2c2c79b9',1,'UA_TwoStateDiscrete_t::data_item_config()'],['../struct_u_a___multi_state_discrete__t.html#a3b208c4c7dd1b5a3ccd5b04f2c2c79b9',1,'UA_MultiStateDiscrete_t::data_item_config()']]],
+  ['data_5fvariable_5fconfig',['data_variable_config',['../struct_u_a___data_item__t.html#a435a70a67c18587476ebf57ac72514f9',1,'UA_DataItem_t']]],
+  ['day',['day',['../struct_u_a_s_d_k___datetime_format__t.html#a97f1bb94a82b5184f78d4ed2ce5b3466',1,'UASDK_DatetimeFormat_t']]],
+  ['deadband_5ftype_5fabsolute',['DEADBAND_TYPE_ABSOLUTE',['../classuasdk_1_1_data_change_filter__t.html#a5f7a4a4fdf74c38c514cfb7b96ff71b3',1,'uasdk::DataChangeFilter_t']]],
+  ['deadband_5ftype_5fnone',['DEADBAND_TYPE_NONE',['../classuasdk_1_1_data_change_filter__t.html#a539df7cf5db755dc5e62123c3924c7dc',1,'uasdk::DataChangeFilter_t']]],
+  ['deadband_5ftype_5fpercent',['DEADBAND_TYPE_PERCENT',['../classuasdk_1_1_data_change_filter__t.html#a8bfce136ab350f319a70f07f9a1528bc',1,'uasdk::DataChangeFilter_t']]],
+  ['definition',['definition',['../struct_u_a___data_item__t.html#aa76a0a1f5e079602a43024bf83c83a6f',1,'UA_DataItem_t']]],
+  ['deletenode',['deleteNode',['../classuasdk_1_1_helper_base__t.html#a760d43bd131d6949323f3cd6993fd743',1,'uasdk::HelperBase_t']]],
+  ['description_5fhandle',['description_handle',['../struct_u_a___base__t.html#af6a68598780b6d337e41b67424ef0861',1,'UA_Base_t::description_handle()'],['../struct_u_a___e_u_information__t.html#af6a68598780b6d337e41b67424ef0861',1,'UA_EUInformation_t::description_handle()']]],
+  ['diagnostics',['DIAGNOSTICS',['../struct_u_a___configuration__t.html#a36d6ecd5d3505be78bf8721905292b6f',1,'UA_Configuration_t']]],
+  ['disable_5fpct_5fdeadband',['DISABLE_PCT_DEADBAND',['../struct_u_a___configuration___filters__t.html#a394ea65f4b16f01055357254d6daa53d',1,'UA_Configuration_Filters_t']]],
+  ['disable_5fpct_5fdeadband_5fdouble',['DISABLE_PCT_DEADBAND_DOUBLE',['../struct_u_a___configuration___filters__t.html#a7283f2044a3e3147b03061d0efabbb02',1,'UA_Configuration_Filters_t']]],
+  ['disable_5fpct_5fdeadband_5fdouble_5fvectors',['DISABLE_PCT_DEADBAND_DOUBLE_VECTORS',['../struct_u_a___configuration___filters__t.html#ad023a50b39d89b2441f4010035dd2fad',1,'UA_Configuration_Filters_t']]],
+  ['disable_5fpct_5fdeadband_5ffloating_5fpoint',['DISABLE_PCT_DEADBAND_FLOATING_POINT',['../struct_u_a___configuration___filters__t.html#a3b5df5fe355035adf0721e6c29c10edc',1,'UA_Configuration_Filters_t']]],
+  ['disable_5fpct_5fdeadband_5ffloating_5fpoint_5fvectors',['DISABLE_PCT_DEADBAND_FLOATING_POINT_VECTORS',['../struct_u_a___configuration___filters__t.html#a81cde719ddd18e32ba0937d184c328ab',1,'UA_Configuration_Filters_t']]],
+  ['disable_5fpct_5fdeadband_5fvectors',['DISABLE_PCT_DEADBAND_VECTORS',['../struct_u_a___configuration___filters__t.html#af80d14041151d5e266309e717914788a',1,'UA_Configuration_Filters_t']]],
+  ['display_5fname_5fhandle',['display_name_handle',['../struct_u_a___base__t.html#a11014a7cf0eddfb5fdfb1f96a4daa5cf',1,'UA_Base_t::display_name_handle()'],['../struct_u_a___e_u_information__t.html#a11014a7cf0eddfb5fdfb1f96a4daa5cf',1,'UA_EUInformation_t::display_name_handle()']]],
+  ['do_5fnot_5fsave_5frejected_5fcertificates',['do_not_save_rejected_certificates',['../struct_u_a___certificate___validation___parameters__t.html#ac804bff89783ac67f8b17d033c530a91',1,'UA_Certificate_Validation_Parameters_t']]],
+  ['donotsaverejectedcertificate',['doNotSaveRejectedCertificate',['../classuasdk_1_1_client_certificate_validation_options__t.html#ab29e0f3ab66adae9a6f9d02fddabccc9',1,'uasdk::ClientCertificateValidationOptions_t']]],
+  ['donotsaverejectedcertificates',['doNotSaveRejectedCertificates',['../classuasdk_1_1_server_certificate_validation_options__t.html#a948b62d12635445b0ef9da6abc031570',1,'uasdk::ServerCertificateValidationOptions_t']]]
+];

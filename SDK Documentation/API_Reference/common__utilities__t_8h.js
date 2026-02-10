@@ -1,0 +1,38 @@
+var common__utilities__t_8h =
+[
+    [ "MILLISECONDS", "common__utilities__t_8h.html#a523f92e3a3a17c1f64110375785270ee", null ],
+    [ "MICROSECONDS", "common__utilities__t_8h.html#a8f3b4ac82ea98ed2bfcd2285f2861a7a", null ],
+    [ "YEAR", "common__utilities__t_8h.html#a5871356500f559add06ea81d60331b1b", null ],
+    [ "MONTH", "common__utilities__t_8h.html#a3729d06495d9713592f79f3122c9e677", null ],
+    [ "DAY", "common__utilities__t_8h.html#a509a01c55cbe47386fe24602b7c7fda1", null ],
+    [ "HOUR", "common__utilities__t_8h.html#a4698ae12cf6a8acb5886fffd0ec897e6", null ],
+    [ "MINUTE", "common__utilities__t_8h.html#ac1454fa04f41c693f39425697a137d82", null ],
+    [ "SECONDS", "common__utilities__t_8h.html#a48fcf4f2eeef6769d588168d4ac2ab0e", null ],
+    [ "MILLI_SECONDS", "common__utilities__t_8h.html#aaffa8248f91bbe72ad0203e2928d4b6f", null ],
+    [ "UASDK_Month_t", "group__grp_miscellaneous.html#ga04ec9ecd18a7ad4b3a2ed13a5a7bab2b", [
+      [ "JANUARY", "group__grp_miscellaneous.html#gga04ec9ecd18a7ad4b3a2ed13a5a7bab2ba43703591e183da695848e33443f41405", null ],
+      [ "FEBRUARY", "group__grp_miscellaneous.html#gga04ec9ecd18a7ad4b3a2ed13a5a7bab2ba27becd82fbf6f9322019f0ac15e5d2f8", null ],
+      [ "MARCH", "group__grp_miscellaneous.html#gga04ec9ecd18a7ad4b3a2ed13a5a7bab2ba9643d50b680531fd28efd57d52e86d41", null ],
+      [ "APRIL", "group__grp_miscellaneous.html#gga04ec9ecd18a7ad4b3a2ed13a5a7bab2baecd9e52062ac25b7b4653ce5553531c6", null ],
+      [ "MAY", "group__grp_miscellaneous.html#gga04ec9ecd18a7ad4b3a2ed13a5a7bab2bab6c4cee5488c943c81d62122822830e4", null ],
+      [ "JUNE", "group__grp_miscellaneous.html#gga04ec9ecd18a7ad4b3a2ed13a5a7bab2ba945a352d55e34c81e027654c0209f509", null ],
+      [ "JULY", "group__grp_miscellaneous.html#gga04ec9ecd18a7ad4b3a2ed13a5a7bab2bad645b2396112d5d9a33ec2acc0d23519", null ],
+      [ "AUGUST", "group__grp_miscellaneous.html#gga04ec9ecd18a7ad4b3a2ed13a5a7bab2bab40cf84788c0a5a41375e30063586b7f", null ],
+      [ "SEPTEMBER", "group__grp_miscellaneous.html#gga04ec9ecd18a7ad4b3a2ed13a5a7bab2bad3da1ebcdb93dbc04b8cd63b7e1bc84b", null ],
+      [ "OCTOBER", "group__grp_miscellaneous.html#gga04ec9ecd18a7ad4b3a2ed13a5a7bab2ba554aba97586ee43f0ca51b0089eed03c", null ],
+      [ "NOVEMBER", "group__grp_miscellaneous.html#gga04ec9ecd18a7ad4b3a2ed13a5a7bab2ba3356ccc34e34421d48e6c4b1e68515fe", null ],
+      [ "DECEMBER", "group__grp_miscellaneous.html#gga04ec9ecd18a7ad4b3a2ed13a5a7bab2ba823acaf8f57efe16924d4233a9547c03", null ]
+    ] ],
+    [ "UASDK_GetDaysInMonth", "group__grp_miscellaneous.html#ga576ac80445398a9acc63a68a969d8a20", null ],
+    [ "UASDK_GetFileTimeFromDateTimeFormat", "group__grp_miscellaneous.html#ga21c509c9c8694b6e1f683633b086cdd5", null ],
+    [ "UASDK_GetDateTimeFormatFromFileTime", "group__grp_miscellaneous.html#ga2988e52585edbbe23fe47a2e8b0b6130", null ],
+    [ "UASDK_GetStringFromFileTime", "group__grp_miscellaneous.html#gaf274e1b8c3605ca08fa8372048a3b7e9", null ],
+    [ "UASDK_GetStringFromDateTimeFormat", "group__grp_miscellaneous.html#ga83e6315703dad7c0875aeda14ae548f8", null ],
+    [ "UASDK_TextToFileTime", "group__grp_miscellaneous.html#ga17e83e0fb3341ebfdb797c2a74ffb4ba", null ],
+    [ "UASDK_Strnlen", "group__grp_miscellaneous.html#ga0650776e4228387ec34feb3ea16f5afe", null ],
+    [ "UASDK_RemoveWhiteSpacesFromInputText", "group__grp_miscellaneous.html#gac6c1a32ac87ced954fe3208f008bbfe5", null ],
+    [ "UASDK_FindCharInInputText", "group__grp_miscellaneous.html#gaf38eee1284bcf00f893eca84c5720524", null ],
+    [ "UASDK_GetSecondsFromInputString", "group__grp_miscellaneous.html#gaa41a55edf0ef7265fca8c47d344d0519", null ],
+    [ "UASDK_GetAscii", "group__grp_miscellaneous.html#ga986b0c394c943f484a1e898b2e7d5067", null ],
+    [ "get_string_ipv4_to_ipv4octet", "group__grp_miscellaneous.html#ga1eae70f171df8c02d876253d90a0189a", null ]
+];

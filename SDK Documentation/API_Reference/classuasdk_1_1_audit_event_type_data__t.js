@@ -1,0 +1,25 @@
+var classuasdk_1_1_audit_event_type_data__t =
+[
+    [ "AuditEventTypeData_t", "classuasdk_1_1_audit_event_type_data__t.html#aa8b3a52d7ed874d57aeda9273ec594a9", null ],
+    [ "~AuditEventTypeData_t", "classuasdk_1_1_audit_event_type_data__t.html#ada744c6d64fcdb53811f0c827a489a5b", null ],
+    [ "UA_DECLARE_RUNTIME_TYPE", "classuasdk_1_1_audit_event_type_data__t.html#a71d22fb25bee950f970a4e07bf4bd090", null ],
+    [ "CopyTo", "classuasdk_1_1_audit_event_type_data__t.html#ae790d445c453a2fd0d777b71caf7f212", null ],
+    [ "CopyFrom", "classuasdk_1_1_audit_event_type_data__t.html#a6c3ebe69db7e5c68b61f22ac48259802", null ],
+    [ "CopyFrom", "classuasdk_1_1_audit_event_type_data__t.html#a8cd75b4aed03445cc961691f442b84e9", null ],
+    [ "Initialise", "classuasdk_1_1_audit_event_type_data__t.html#a67a41e510e0426af456f462c779bd6ce", null ],
+    [ "IsOfType", "classuasdk_1_1_audit_event_type_data__t.html#a3ae20a7fd195f52f4e47eab9e0161ec9", null ],
+    [ "AttributeValue", "classuasdk_1_1_audit_event_type_data__t.html#a0ca1ddc286863fc3cb39b483bde08b78", null ],
+    [ "AttributeValue", "classuasdk_1_1_audit_event_type_data__t.html#ae3e878339239f5ea449dbf816c5ea6e3", null ],
+    [ "TypeId", "classuasdk_1_1_audit_event_type_data__t.html#ac6c2d714176950badf21e9c4cb922e7a", null ],
+    [ "ActionTimeStamp", "classuasdk_1_1_audit_event_type_data__t.html#aade50e9cc39c681d12fb13640b3d8e17", null ],
+    [ "ActionTimeStamp", "classuasdk_1_1_audit_event_type_data__t.html#a15724ee9ef41b49bb964bb8db5f6171a", null ],
+    [ "Status", "classuasdk_1_1_audit_event_type_data__t.html#a0bea1bf545d48d4e554ed495071cfe89", null ],
+    [ "Status", "classuasdk_1_1_audit_event_type_data__t.html#a657ddcceb0b557add7d443d6935054ea", null ],
+    [ "ServerId", "classuasdk_1_1_audit_event_type_data__t.html#a40fe2be6a764288489e1020dcc94938e", null ],
+    [ "ServerId", "classuasdk_1_1_audit_event_type_data__t.html#ad469c7f47e42051d3e07f41872dbac1a", null ],
+    [ "ClientAuditEntryId", "classuasdk_1_1_audit_event_type_data__t.html#ab17e03e56fff3d8df61574835d9e69dd", null ],
+    [ "ClientAuditEntryId", "classuasdk_1_1_audit_event_type_data__t.html#a4ce625fe170bf8890cfa2359319d2395", null ],
+    [ "ClientUserId", "classuasdk_1_1_audit_event_type_data__t.html#a377841d8b729f2abb37579a80fcb0056", null ],
+    [ "ClientUserId", "classuasdk_1_1_audit_event_type_data__t.html#a722e9840219c441c344dd24e990c01d4", null ],
+    [ "TYPE_ID", "classuasdk_1_1_audit_event_type_data__t.html#a9c688b1fd10f9c0dccf6034684369e8a", null ]
+];

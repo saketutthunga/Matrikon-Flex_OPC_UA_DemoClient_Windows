@@ -1,0 +1,26 @@
+var modules =
+[
+    [ "Address Space Interfaces", "group__grp_address_space.html", "group__grp_address_space" ],
+    [ "Public interface", "group___u_a_security_a_p_i.html", "group___u_a_security_a_p_i" ],
+    [ "UA Server", "group__grp_server.html", "group__grp_server" ],
+    [ "UA Server C API", "group__grp_server___c___a_p_i.html", "group__grp_server___c___a_p_i" ],
+    [ "UA Server Single Thread Implementation", "group__grp_server___s_t.html", "group__grp_server___s_t" ],
+    [ "UA Server MultiThread Implementation", "group__grp_server___m_t.html", "group__grp_server___m_t" ],
+    [ "TCP/IP Functions", "group__grp_tcp_ip.html", "group__grp_tcp_ip" ],
+    [ "Memory Allocation Functions", "group__grp_memory.html", "group__grp_memory" ],
+    [ "Security Functions", "group__grp_security.html", "group__grp_security" ],
+    [ "OPC UA Status Codes", "group__grp_status_codes.html", "group__grp_status_codes" ],
+    [ "Buffers", "group__grp_buffers.html", "group__grp_buffers" ],
+    [ "Smart Pointers", "group__grp_smart_pointer.html", "group__grp_smart_pointer" ],
+    [ "Data Type Definitions", "group__grp_data_type.html", "group__grp_data_type" ],
+    [ "Timers", "group__grp_timer.html", "group__grp_timer" ],
+    [ "Miscellaneous", "group__grp_miscellaneous.html", "group__grp_miscellaneous" ],
+    [ "C Type Definitions", "group__grp_c_types.html", "group__grp_c_types" ],
+    [ "UA Server Build Configuration Definitions", "group__grp_build_config.html", "group__grp_build_config" ],
+    [ "UA Server Configuration", "group__grp_server_config.html", "group__grp_server_config" ],
+    [ "UA Server Lock implementation for Single thread", "group__grplock_s_t.html", "group__grplock_s_t" ],
+    [ "UA Server Lock implementation for CPP11 standard", "group__grplock_c_p_p11.html", "group__grplock_c_p_p11" ],
+    [ "Events, Alarms and Conditions Interfaces", "group__grp_eventsand_a_c.html", "group__grp_eventsand_a_c" ],
+    [ "Client Interfaces", "group__grp_client.html", "group__grp_client" ],
+    [ "Build Macros", "group__grp_build.html", "group__grp_build" ]
+];

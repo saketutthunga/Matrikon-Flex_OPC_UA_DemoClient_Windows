@@ -1,0 +1,26 @@
+var group__grp_address_space___c___a_p_i =
+[
+    [ "UAServer_Delete_all_nodes", "group__grp_address_space___c___a_p_i.html#gae1e573e0348e3d3a1b86f142939b8700", null ],
+    [ "UAServer_Delete_node", "group__grp_address_space___c___a_p_i.html#ga19b38b55bdd7b950d98000516a22f3c3", null ],
+    [ "UAServer_Init_config_structure_Folder", "group__grp_address_space___c___a_p_i.html#ga40347a7a2fa1afafa7c1fcd01e84bf2c", null ],
+    [ "UAServer_Create_Folder", "group__grp_address_space___c___a_p_i.html#gac467e92769a3bee75aab806c8ccd18ae", null ],
+    [ "UAServer_Init_config_structure_View", "group__grp_address_space___c___a_p_i.html#ga15ba1c4ce762909339adc698c0a9ac96", null ],
+    [ "UAServer_Create_View", "group__grp_address_space___c___a_p_i.html#ga0bb09dcb741e00a67205bbaca072084d", null ],
+    [ "UAServer_Init_config_structure_Method", "group__grp_address_space___c___a_p_i.html#gafbbf2879fcc4a6d75db1b79a065bd389", null ],
+    [ "UAServer_Create_Method", "group__grp_address_space___c___a_p_i.html#ga0e90061e216bb23a81f13bf9b1509af5", null ],
+    [ "UAServer_Init_config_structure_BaseDataVariable", "group__grp_address_space___c___a_p_i.html#gafb3dce597fb67c2500ccb77353fe93f2", null ],
+    [ "UAServer_Create_BaseDataVariable", "group__grp_address_space___c___a_p_i.html#ga1c33a086694c3655a5ab4c4c7458d451", null ],
+    [ "UAServer_Init_config_structure_DataItem", "group__grp_address_space___c___a_p_i.html#ga72fa01cf4b3a23cc0c1ca89855b1ad10", null ],
+    [ "UAServer_Create_DataItem", "group__grp_address_space___c___a_p_i.html#ga58cfb8a49b693dbe8f76545a32ed7582", null ],
+    [ "UAServer_Init_config_structure_AnalogItem", "group__grp_address_space___c___a_p_i.html#ga89c2c87b882c47fe04eacd37b207a700", null ],
+    [ "UAServer_Create_AnalogItem", "group__grp_address_space___c___a_p_i.html#gadcbbb0be96a00459d3ddfd4e245d2067", null ],
+    [ "UAServer_Init_config_structure_TwoStateDiscrete", "group__grp_address_space___c___a_p_i.html#ga42c8dde473b6bee871ead6ea42fb934a", null ],
+    [ "UAServer_Create_TwoStateDiscrete", "group__grp_address_space___c___a_p_i.html#gae583b96c8223682346bcaf2487cdfb80", null ],
+    [ "UAServer_Init_config_structure_MultiStateDiscrete", "group__grp_address_space___c___a_p_i.html#gac90ac0e027e59e94d6dff6c9be6fe4d0", null ],
+    [ "UAServer_Create_MultiStateDiscrete", "group__grp_address_space___c___a_p_i.html#ga2bb89b060e52ef0648bff3e9dceee73c", null ],
+    [ "UAServer_Init_config_structure_File", "group__grp_address_space___c___a_p_i.html#gafc3441e81a4f9b67979cfe5aa14ef0b1", null ],
+    [ "UAServer_Create_File", "group__grp_address_space___c___a_p_i.html#ga8d7a45852590db69e3f996990dc85ff6", null ],
+    [ "UAServer_Add_to_folder", "group__grp_address_space___c___a_p_i.html#gab9fe34a8d81c4e73b0ccf3fa9cc66af0", null ],
+    [ "UAServer_Add_to_folder_with_view_mask", "group__grp_address_space___c___a_p_i.html#gae6c3db4e1313e8e1473504ccb80aa9e4", null ],
+    [ "UAServer_Add_to_objects_folder", "group__grp_address_space___c___a_p_i.html#ga1976270ad4561398d25fd8e0ae32b2e2", null ]
+];

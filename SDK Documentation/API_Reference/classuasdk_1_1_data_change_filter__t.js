@@ -1,0 +1,36 @@
+var classuasdk_1_1_data_change_filter__t =
+[
+    [ "DataChangeTrigger_t", "classuasdk_1_1_data_change_filter__t.html#afc7dc81df2aa901ef9add28a68567eec", [
+      [ "OPCUA_DATACHANGE_TRIGGER_STATUS", "classuasdk_1_1_data_change_filter__t.html#afc7dc81df2aa901ef9add28a68567eecaabd0e5f54c8b575609d56c36b233adb8", null ],
+      [ "OPCUA_DATACHANGE_TRIGGER_STATUS_VALUE", "classuasdk_1_1_data_change_filter__t.html#afc7dc81df2aa901ef9add28a68567eecabf5c3982968e575c73a10dbb314fd122", null ],
+      [ "OPCUA_DATACHANGE_TRIGGER_STATUS_VALUE_TIMESTAMP", "classuasdk_1_1_data_change_filter__t.html#afc7dc81df2aa901ef9add28a68567eeca33d76616351a9db5ba2aec5d166fbad9", null ],
+      [ "OPCUA_DATACHANGE_TRIGGER_END", "classuasdk_1_1_data_change_filter__t.html#afc7dc81df2aa901ef9add28a68567eeca975a9a12bf3be4e9f77faf325215fadc", null ]
+    ] ],
+    [ "DataChangeFilter_t", "classuasdk_1_1_data_change_filter__t.html#a2ac6782f1ce17c9ddbc5819b522470f3", null ],
+    [ "~DataChangeFilter_t", "classuasdk_1_1_data_change_filter__t.html#acbad0e156553efabd1d5ec8bad409b38", null ],
+    [ "UA_DECLARE_RUNTIME_TYPE", "classuasdk_1_1_data_change_filter__t.html#a22eb636c6ce624fa571dd93a63414756", null ],
+    [ "operator=", "classuasdk_1_1_data_change_filter__t.html#a68a35dcfcabcc4b6192da55b1848f0f6", null ],
+    [ "operator==", "classuasdk_1_1_data_change_filter__t.html#a78305098aa28cef347842add88d455a7", null ],
+    [ "operator==", "classuasdk_1_1_data_change_filter__t.html#a6c764a99a5f75c5f599740c5b19b86a5", null ],
+    [ "operator>", "classuasdk_1_1_data_change_filter__t.html#ace2a5ff7cadb6b013dd2449d141e9232", null ],
+    [ "operator>", "classuasdk_1_1_data_change_filter__t.html#a3c50fc5c856acfcab768df1f53d4551f", null ],
+    [ "CopyTo", "classuasdk_1_1_data_change_filter__t.html#ae790d445c453a2fd0d777b71caf7f212", null ],
+    [ "CopyFrom", "classuasdk_1_1_data_change_filter__t.html#ab686168b197924257e246090a95fcd76", null ],
+    [ "CopyFrom", "classuasdk_1_1_data_change_filter__t.html#a6c3ebe69db7e5c68b61f22ac48259802", null ],
+    [ "TypeId", "classuasdk_1_1_data_change_filter__t.html#ac6c2d714176950badf21e9c4cb922e7a", null ],
+    [ "BinaryEncodingId", "classuasdk_1_1_data_change_filter__t.html#aa297d2d1c0beb4afb5e5463dc163287b", null ],
+    [ "Trigger", "classuasdk_1_1_data_change_filter__t.html#a4e19b0c6a78861ba215257945fec1a78", null ],
+    [ "Trigger", "classuasdk_1_1_data_change_filter__t.html#aef58acfa4786d2186b27a761053c5898", null ],
+    [ "DeadbandType", "classuasdk_1_1_data_change_filter__t.html#ad95a6bf7417636cedae8ff55f8f1e602", null ],
+    [ "DeadbandType", "classuasdk_1_1_data_change_filter__t.html#a6b21254e0abdc9a7a285b4a70501add2", null ],
+    [ "DeadbandValue", "classuasdk_1_1_data_change_filter__t.html#aaf9b250b51dafc5203fd4008517e1460", null ],
+    [ "DeadbandValue", "classuasdk_1_1_data_change_filter__t.html#a19da13dc38c0484da3bff91e6e7c2b98", null ],
+    [ "Encode", "classuasdk_1_1_data_change_filter__t.html#ad7ca9c377487b46c599983a2c6c54f50", null ],
+    [ "Decode", "classuasdk_1_1_data_change_filter__t.html#a4ef10dcff9a74f59b219591492858a79", null ],
+    [ "DoesValuePassFilter", "classuasdk_1_1_data_change_filter__t.html#ae8652c247728262241e41de05b046161", null ],
+    [ "CalculateDeadbandScalar", "classuasdk_1_1_data_change_filter__t.html#a01100788173db307547d9136f68246fa", null ],
+    [ "DEADBAND_TYPE_NONE", "classuasdk_1_1_data_change_filter__t.html#a539df7cf5db755dc5e62123c3924c7dc", null ],
+    [ "DEADBAND_TYPE_ABSOLUTE", "classuasdk_1_1_data_change_filter__t.html#a5f7a4a4fdf74c38c514cfb7b96ff71b3", null ],
+    [ "DEADBAND_TYPE_PERCENT", "classuasdk_1_1_data_change_filter__t.html#a8bfce136ab350f319a70f07f9a1528bc", null ],
+    [ "TYPE_ID", "classuasdk_1_1_data_change_filter__t.html#a9c688b1fd10f9c0dccf6034684369e8a", null ]
+];
